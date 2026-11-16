@@ -36,8 +36,8 @@ def check_structure():
         ):
             continue
         content = re.sub(r"```.*?```", "", file.read_text(encoding="utf-8"), flags=re.S)
-        for target in re.findall(r"\[[^\]\n]+\]\(([^)]+)\)", content):
-            target = target.split("#", 1)[0].strip("<>")
+        for raw_target in re.findall(r"\[[^\]\n]+\]\(([^)]+)\)", content):
+            target = raw_target.split("#", 1)[0].strip("<>")
             if not target or re.match(r"^[a-z][a-z0-9+.-]*:", target, re.I):
                 continue
             links += 1
