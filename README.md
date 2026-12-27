@@ -1,3 +1,9 @@
+> [!NOTE]
+> 本 Skill 已迁至 [Global Growth Skills](https://github.com/NextVariable/global-growth-skills/tree/main/skills/global-gtm-strategy-skill)，名称与调用方式不变。以下保留原版说明，更新请前往主仓。
+>
+> This Skill is now maintained in [Global Growth Skills](https://github.com/NextVariable/global-growth-skills#quick-start). To install just this Skill for Codex, run
+> `npx skills add NextVariable/global-growth-skills --skill global-gtm-strategy-skill --agent codex --copy`
+
 ![Global GTM Strategy — five independent growth skills](docs/assets/cover.svg)
 
 # Global GTM Strategy
